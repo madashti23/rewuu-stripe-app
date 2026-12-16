@@ -11,5 +11,5 @@ ui_extension:
     - viewport: stripe.dashboard.customer.detail
       component: FeedbackLink
     - viewport: stripe.dashboard.drawer.default
-      component: FeedbackLink
+      component: FeedbackLinkDefault
 extensions: []

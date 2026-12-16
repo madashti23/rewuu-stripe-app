@@ -51,7 +51,9 @@ Publishing to the Stripe App Marketplace requires an activated live Stripe accou
 ```
 stripe-app.yaml             app manifest (v2)
 icons/icon.png              300x300 app icon
-src/views/FeedbackLink.tsx  drawer view for the customer detail and default viewports
+src/components/FeedbackLinkPanel.tsx  shared drawer panel UI
+src/views/FeedbackLink.tsx  customer detail viewport wrapper
+src/views/FeedbackLinkDefault.tsx  dashboard-wide drawer viewport wrapper
 src/lib/formLink.ts         Rewuu form link validation
 src/**/*.test.ts(x)         unit tests (vitest)
 ```

@@ -2,6 +2,7 @@ import { render } from '@stripe/ui-extension-sdk/testing';
 import { Button, ContextView, Link, TextField } from '@stripe/ui-extension-sdk/ui';
 
 import FeedbackLink from './FeedbackLink';
+import FeedbackLinkDefault from './FeedbackLinkDefault';
 
 describe('FeedbackLink', () => {
   it('renders the Rewuu Feedback Forms panel', () => {
@@ -19,6 +20,13 @@ describe('FeedbackLink', () => {
     expect(wrapper.find(TextField)).not.toBeNull();
     expect(wrapper.find(Button)).toContainText('Copy link');
     expect(wrapper.find(Button)!.prop('disabled')).toBe(true);
+  });
+
+  it('renders the same panel for the dashboard-wide drawer viewport', () => {
+    const { wrapper } = render(<FeedbackLinkDefault />);
+
+    expect(wrapper.find(ContextView)!.prop('title')).toBe('Rewuu Feedback Forms');
+    expect(wrapper.find(TextField)).not.toBeNull();
   });
 
   it('enables Open form and Copy link only for a valid Rewuu form link', async () => {
