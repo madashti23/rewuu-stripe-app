@@ -1,0 +1,15 @@
+$schema: https://stripe.com/stripe-app/v2.0.0/schema
+id: 'com.rewuu.feedbackforms'
+name: 'Rewuu Feedback Forms'
+version: 1.0.0
+icon: icons/icon.png
+declarations:
+  distribution_type: public
+  sandbox_install_compatible: true
+ui_extension:
+  views:
+    - viewport: stripe.dashboard.customer.detail
+      component: FeedbackLink
+    - viewport: stripe.dashboard.drawer.default
+      component: FeedbackLink
+extensions: []
